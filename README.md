@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="DLD Workbench — Digital logic circuits in Proteus">
+</p>
+
 # 🔌 DLD Workbench
 
 ![GitHub License](https://img.shields.io/github/license/H0NEYP0T-466/dld-workbench?style=for-the-badge&color=brightgreen)
