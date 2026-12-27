@@ -1,9 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc"><title id="title">DLD Workbench — digital logic design</title><desc id="desc">A half-adder schematic, truth table and seven-segment display motif illustrate the repository's Proteus digital logic labs.</desc>
-<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#a2b7af"/></pattern></defs><rect width="1200" height="350" rx="12" fill="#e9ede2"/><rect width="1200" height="350" rx="12" fill="url(#grid)"/>
-<g font-family="system-ui,sans-serif" fill="#23413d"><text x="600" y="62" font-size="56" font-weight="800" text-anchor="middle">DLD Workbench</text><text x="600" y="96" font-size="24" font-weight="600" text-anchor="middle">Build and simulate digital logic circuits in Proteus</text></g>
-<path d="M35 116h1130" stroke="#83a49b" stroke-width="2"/>
-<g transform="translate(47 126)" stroke="#25645b" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M14 34H136M14 73H136M73 34V126H136M104 73V155H136"/><path d="M136 13Q159 53 136 94Q199 108 228 53Q199-2 136 13Z" fill="#dcebe2"/><path d="M126 14Q151 53 126 94"/><path d="M136 111h42a40 40 0 0 1 0 80h-42z" fill="#dcebe2"/><path d="M228 53h134M218 151h144"/><g fill="#24665a"><circle cx="73" cy="34" r="4"/><circle cx="104" cy="73" r="4"/><circle cx="362" cy="53" r="6"/><circle cx="362" cy="151" r="6"/></g></g>
-<g font-family="monospace" font-size="20" fill="#23413d" font-weight="700"><text x="47" y="154">A</text><text x="47" y="196">B</text><text x="229" y="184">XOR</text><text x="230" y="283">AND</text><text x="423" y="185">SUM</text><text x="423" y="283">CARRY</text></g>
-<g transform="translate(520 130)" font-family="monospace" font-size="21" text-anchor="middle" fill="#23413d"><rect width="330" height="181" rx="8" fill="#f7faf5" stroke="#7c9e90" stroke-width="2"/><rect width="330" height="34" rx="8" fill="#bdd4c7"/><g font-weight="700"><text x="35" y="24">A</text><text x="94" y="24">B</text><text x="180" y="24">SUM</text><text x="273" y="24">CARRY</text></g><g stroke="#c9d9ce" stroke-width="1"><path d="M0 72h330M0 107h330M0 142h330M66 0v181M125 0v181M229 0v181"/></g><g font-weight="600"><text x="35" y="61">0</text><text x="94" y="61">0</text><text x="180" y="61">0</text><text x="273" y="61">0</text><text x="35" y="96">0</text><text x="94" y="96">1</text><text x="180" y="96">1</text><text x="273" y="96">0</text><text x="35" y="131">1</text><text x="94" y="131">0</text><text x="180" y="131">1</text><text x="273" y="131">0</text><text x="35" y="166">1</text><text x="94" y="166">1</text><text x="180" y="166">0</text><text x="273" y="166">1</text></g></g>
-<rect x="902" y="133" width="223" height="179" rx="13" fill="#233c36" stroke="#7c9e90" stroke-width="3"/><g fill="#e56d52"><path d="M970 153h85l8 9-8 9h-85l-8-9zM970 216h85l8 9-8 9h-85l-8-9zM970 279h85l8 9-8 9h-85l-8-9zM1061 173l10-8 9 8v43l-9 8-10-8zM1061 236l10-8 9 8v43l-9 8-10-8zM952 173l10-8 9 8v43l-9 8-10-8zM952 236l10-8 9 8v43l-9 8-10-8z"/></g><text x="1014" y="331" font-size="17" font-family="monospace" fill="#23413d" text-anchor="middle">7-SEGMENT LAB</text><text x="48" y="331" font-size="17" font-family="monospace" fill="#23413d">HALF-ADDER EXERCISE</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">DLD Workbench</title><desc id="desc">A single glassy luminous XOR gate rises from a teal electronic board, with flowing copper traces and a warm output glow, inspired by the repository's Proteus logic-gate labs.</desc>
+<defs>
+<linearGradient id="pcb" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#092c2b"/><stop offset=".56" stop-color="#123c3a"/><stop offset="1" stop-color="#061d21"/></linearGradient>
+<radialGradient id="cyan"><stop stop-color="#73ffe4" stop-opacity=".42"/><stop offset="1" stop-color="#43d9bf" stop-opacity="0"/></radialGradient>
+<radialGradient id="lamp"><stop stop-color="#ffdc9b" stop-opacity=".8"/><stop offset="1" stop-color="#f0a44a" stop-opacity="0"/></radialGradient>
+<linearGradient id="gate" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c0fff0"/><stop offset=".2" stop-color="#6de4cc"/><stop offset=".54" stop-color="#238d83"/><stop offset="1" stop-color="#19574e"/></linearGradient>
+<linearGradient id="trace"><stop stop-color="#173e3e"/><stop offset=".5" stop-color="#8fb29a"/><stop offset="1" stop-color="#62e8ca"/></linearGradient>
+<clipPath id="r"><rect width="1200" height="340" rx="19"/></clipPath>
+</defs><g clip-path="url(#r)"><rect width="1200" height="340" fill="url(#pcb)"/>
+<ellipse cx="920" cy="170" rx="300" ry="252" fill="url(#cyan)"/>
+<g stroke="#548478" opacity=".29" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M0 21H598L691 95H812M0 50H573L661 127H791M16 316H623L698 226H823M67 340H686L759 260H919M1180 36H1058L1010 84M1200 310H1076L1008 242"/><path d="M0 278H569L627 201H730M1200 267H1103L1058 222"/></g>
+<g fill="none" stroke-width="4" stroke="url(#trace)" stroke-linecap="round"><path d="M651 87H730L801 127H856"/><path d="M563 285H733L801 216H856"/><path d="M1048 170H1147L1200 133"/></g>
+<g fill="#91c7b0"><circle cx="651" cy="87" r="5"/><circle cx="563" cy="285" r="5"/><circle cx="730" cy="87" r="4"/><circle cx="733" cy="285" r="4"/></g>
+<ellipse cx="944" cy="267" rx="169" ry="29" fill="#041616" opacity=".6"/>
+<g transform="translate(929 167)">
+<path d="M-103-103Q-58-12-103 103Q39 127 138 0Q39-127-103-103Z" fill="#123f3b" stroke="#2da89b" stroke-width="5" transform="translate(7 11)"/>
+<path d="M-103-103Q-58-12-103 103Q39 127 138 0Q39-127-103-103Z" fill="url(#gate)" stroke="#b5ffea" stroke-width="3.2"/>
+<path d="M-126-103Q-80-12-126 103" stroke="#9bfbe5" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M-91-87Q29-104 115-10" stroke="#e7fff8" stroke-width="4" fill="none" stroke-linecap="round" opacity=".78"/>
+<path d="M-77 85Q41 83 112 14" stroke="#13877a" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<circle cx="1101" cy="167" r="70" fill="url(#lamp)"/><circle cx="1101" cy="167" r="12" fill="#ffcc83" stroke="#fff5d0" stroke-width="2"/>
+<g font-family="system-ui,-apple-system,sans-serif"><text x="58" y="150" font-size="77" font-weight="850" letter-spacing="-4" fill="#effff8">DLD Workbench</text><text x="62" y="203" font-size="30" fill="#b2ded1">The building blocks of digital logic.</text></g>
+</g></svg>
