@@ -1,25 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">DLD Workbench</title><desc id="desc">A single glassy luminous XOR gate rises from a teal electronic board, with flowing copper traces and a warm output glow, inspired by the repository's Proteus logic-gate labs.</desc>
-<defs>
-<linearGradient id="pcb" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#092c2b"/><stop offset=".56" stop-color="#123c3a"/><stop offset="1" stop-color="#061d21"/></linearGradient>
-<radialGradient id="cyan"><stop stop-color="#73ffe4" stop-opacity=".42"/><stop offset="1" stop-color="#43d9bf" stop-opacity="0"/></radialGradient>
-<radialGradient id="lamp"><stop stop-color="#ffdc9b" stop-opacity=".8"/><stop offset="1" stop-color="#f0a44a" stop-opacity="0"/></radialGradient>
-<linearGradient id="gate" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c0fff0"/><stop offset=".2" stop-color="#6de4cc"/><stop offset=".54" stop-color="#238d83"/><stop offset="1" stop-color="#19574e"/></linearGradient>
-<linearGradient id="trace"><stop stop-color="#173e3e"/><stop offset=".5" stop-color="#8fb29a"/><stop offset="1" stop-color="#62e8ca"/></linearGradient>
-<clipPath id="r"><rect width="1200" height="340" rx="19"/></clipPath>
-</defs><g clip-path="url(#r)"><rect width="1200" height="340" fill="url(#pcb)"/>
-<ellipse cx="920" cy="170" rx="300" ry="252" fill="url(#cyan)"/>
-<g stroke="#548478" opacity=".29" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M0 21H598L691 95H812M0 50H573L661 127H791M16 316H623L698 226H823M67 340H686L759 260H919M1180 36H1058L1010 84M1200 310H1076L1008 242"/><path d="M0 278H569L627 201H730M1200 267H1103L1058 222"/></g>
-<g fill="none" stroke-width="4" stroke="url(#trace)" stroke-linecap="round"><path d="M651 87H730L801 127H856"/><path d="M563 285H733L801 216H856"/><path d="M1048 170H1147L1200 133"/></g>
-<g fill="#91c7b0"><circle cx="651" cy="87" r="5"/><circle cx="563" cy="285" r="5"/><circle cx="730" cy="87" r="4"/><circle cx="733" cy="285" r="4"/></g>
-<ellipse cx="944" cy="267" rx="169" ry="29" fill="#041616" opacity=".6"/>
-<g transform="translate(929 167)">
-<path d="M-103-103Q-58-12-103 103Q39 127 138 0Q39-127-103-103Z" fill="#123f3b" stroke="#2da89b" stroke-width="5" transform="translate(7 11)"/>
-<path d="M-103-103Q-58-12-103 103Q39 127 138 0Q39-127-103-103Z" fill="url(#gate)" stroke="#b5ffea" stroke-width="3.2"/>
-<path d="M-126-103Q-80-12-126 103" stroke="#9bfbe5" stroke-width="8" fill="none" stroke-linecap="round"/>
-<path d="M-91-87Q29-104 115-10" stroke="#e7fff8" stroke-width="4" fill="none" stroke-linecap="round" opacity=".78"/>
-<path d="M-77 85Q41 83 112 14" stroke="#13877a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>DLD Workbench</title><desc>Half adder. Inputs A and B connect to an XOR for sum and an AND for carry.</desc>
+<path fill="#0e352e" d="M0 0h1200v300H0z"/>
+<g font-family="Arial,sans-serif" fill="#fff6cd">
+<text x="40" y="145" font-size="72" font-weight="bold" letter-spacing="-3">DLD Workbench</text>
+<text x="45" y="206" font-size="33">Digital logic in Proteus</text>
+<g stroke="#89dfb5" fill="none" stroke-width="5">
+<path d="M679 54h185M679 106h185M726 54v144h124M786 106v144h64M970 80h67M970 224h67"/>
+<path fill="#0e352e" stroke="#ffda80" d="M850 31Q935 31 970 80Q935 129 850 129Q889 80 850 31ZM850 175h70a50 49 0 0 1 0 98h-70z"/>
+<path stroke="#ffda80" d="M835 31Q874 80 835 129"/>
 </g>
-<circle cx="1101" cy="167" r="70" fill="url(#lamp)"/><circle cx="1101" cy="167" r="12" fill="#ffcc83" stroke="#fff5d0" stroke-width="2"/>
-<g font-family="system-ui,-apple-system,sans-serif"><text x="58" y="150" font-size="77" font-weight="850" letter-spacing="-4" fill="#effff8">DLD Workbench</text><text x="62" y="203" font-size="30" fill="#b2ded1">The building blocks of digital logic.</text></g>
+<circle cx="726" cy="54" r="8"/><circle cx="786" cy="106" r="8"/>
+<g font-size="30"><text x="642" y="65">A</text><text x="642" y="117">B</text><text x="1049" y="91">Sum</text><text x="1049" y="235">Carry</text></g>
 </g></svg>
